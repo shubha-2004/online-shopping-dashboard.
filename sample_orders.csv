@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,category,product_name,quantity,total_amount
+ORD001,C001,2026-12-01 19:30:00,Electronics,Wireless Headphones Pro,1,2499
+ORD002,C002,2026-12-02 14:15:00,Fashion,Cotton Casual Jacket,2,4398
+ORD003,C001,2026-12-03 20:10:00,Books,Bestseller Novel,1,499
+ORD004,C003,2026-12-04 11:05:00,Home & Kitchen,LED Desk Lamp,2,1798
+ORD005,C004,2026-12-05 21:45:00,Sports,Stainless Water Bottle,3,1797
